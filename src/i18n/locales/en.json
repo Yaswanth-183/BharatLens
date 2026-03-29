@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "brand": "BharatLens",
+    "analyze": "Analyze",
+    "credit": "Credit Score",
+    "logout": "Logout"
+  },
+  "login": {
+    "title": "BharatLens",
+    "subtitle": "Empowering India's Financial Future",
+    "interface": "Interface",
+    "language": "Language",
+    "email": "Email Address",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot?",
+    "submit": "Access Dashboard",
+    "banker": "Banker / NBFC",
+    "rural": "Rural User"
+  },
+  "dashboard": {
+    "greeting": "Hello",
+    "safe": "Your money is safe today",
+    "transactions": "Transactions Today",
+    "fraud": "Fraud Prevented",
+    "latency": "Avg Latency",
+    "f1": "F1 Score",
+    "recentActivity": "Recent Activity",
+    "viewAll": "View All",
+    "loanEligible": "Eligible Amount",
+    "apply": "Apply",
+    "trustScore": "Trust"
+  },
+  "analyze": {
+    "title": "Transaction Simulator",
+    "subtitle": "Test the BharatLens AI Engine",
+    "amount": "Transaction Amount (₹)",
+    "upiId": "Merchant UPI ID",
+    "location": "Location",
+    "device": "Device",
+    "submit": "Analyze Transaction",
+    "processing": "AI Engine Processing...",
+    "riskBreakdown": "Risk Factor Breakdown",
+    "block": "Flag & Block",
+    "falsePositive": "Report False Positive"
+  },
+  "credit": {
+    "step1": "Profile Details",
+    "step2": "Behavior Signals",
+    "step3": "Income & Savings",
+    "step4": "Your Score",
+    "name": "Full Name",
+    "state": "State",
+    "occupation": "Occupation",
+    "recharge": "Mobile Recharge Frequency",
+    "bills": "Bill Payment History",
+    "income": "Monthly Income (₹)",
+    "savings": "Current Savings (₹)",
+    "continue": "Continue",
+    "back": "Back",
+    "generate": "Generate Score",
+    "eligible": "Eligible Loan Amount",
+    "apply": "Apply for Loan Now"
+  },
+  "chat": {
+    "title": "BharatLens Sahayak",
+    "subtitle": "AI Financial Guide",
+    "placeholder": "Ask about your credit score...",
+    "listening": "Listening...",
+    "recording": "Recording Audio... Speak Now"
+  },
+  "status": {
+    "safe": "Safe",
+    "flagged": "Flagged",
+    "highRisk": "High Risk",
+    "lowRisk": "Low Risk"
+  }
+}
